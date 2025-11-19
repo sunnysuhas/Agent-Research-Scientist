@@ -1,0 +1,5 @@
+Molecular Property Prediction with GNNs
+We explore architectures for molecular property prediction and compare dataset splits...
+Methods: Data augmentation and contrastive pretraining are evaluated.
+Results: Contrastive methods improve downstream prediction.
+Conclusion: Pretraining helps but reproducibility varies across datasets.

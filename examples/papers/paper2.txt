@@ -1,0 +1,5 @@
+Advances in Graph-Based Deep Learning
+This paper surveys graph convolutional approaches and their application to chemistry...
+Methods: Spectral and spatial methods, pooling, and hierarchical models are discussed.
+Results: Applications to molecular graphs and social networks are surveyed.
+Conclusion: Scalability and interpretability remain open challenges.

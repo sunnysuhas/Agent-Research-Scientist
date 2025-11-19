@@ -1,0 +1,5 @@
+Graph Neural Networks for Molecules: An Overview
+Graph Neural Networks (GNNs) have emerged as a powerful tool for modelling molecular structures...
+Methods: We review message passing neural networks, graph attention, and recent variants.
+Results: Benchmarks show improved property prediction on QM9 and other datasets.
+Conclusion: GNNs are promising but require more standard benchmarks.
